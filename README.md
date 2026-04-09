@@ -17,8 +17,8 @@ This patched version replaces the two `4096.0` comparisons in the compiled bytec
 ### Via jsDelivr CDN
 
 ```html
-<script src="https://cdn.jsdelivr.net/gh/lemonlion/plantuml-js-plantuml_limit_size_8192@v1.2026.3beta6-patched/viz-global.js"></script>
-<script src="https://cdn.jsdelivr.net/gh/lemonlion/plantuml-js-plantuml_limit_size_8192@v1.2026.3beta6-patched/plantuml.js"></script>
+<script src="https://cdn.jsdelivr.net/gh/lemonlion/plantuml-js-plantuml_limit_size_16384@v1.2026.3beta6-patched/viz-global.js"></script>
+<script src="https://cdn.jsdelivr.net/gh/lemonlion/plantuml-js-plantuml_limit_size_16384@v1.2026.3beta6-patched/plantuml.js"></script>
 ```
 
 ## Source version
